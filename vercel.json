@@ -1,3 +1,15 @@
 {
-  "version": 2
+  "version": 2,
+  "redirects": [
+    {
+      "source": "/dolomites",
+      "destination": "/",
+      "statusCode": 302
+    },
+    {
+      "source": "/dolomites/:path*",
+      "destination": "/",
+      "statusCode": 302
+    }
+  ]
 }
